@@ -4,9 +4,9 @@
 this is the home of HQL Builder:
 a tool to construct Hibernate HQL queries; HQL Builder is not a stand-alone program but rather a library to include in your project that uses hibernate to access the database; a separate client and (web)service is available but it runs well as a single program after being configured correctly and having access to the Hibernate entity classes and all necessary libraries of your project
 
-*version 2.0.7 is the latest version
+version 2.0.7 is the latest version
 
-releases can be found here: https://github.com/jurgendl/mvn-repo/raw/master/releases
+Maven releases can be found here: https://github.com/jurgendl/mvn-repo/raw/master/releases
 
 the libraries not available on the official Maven repository can be found here: https://github.com/jurgendl/mvn-repo/raw/master/releases
 
