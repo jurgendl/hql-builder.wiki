@@ -1,4 +1,5 @@
-http://hql-builder.googlecode.com/svn/site/hql-builder-logo.png
+![](https://raw.githubusercontent.com/jurgendl/hql-builder/master/hql-builder/hql-builder-common/src/main/resources/hql-builder-logo.png)
+
 
 this is the home of HQL Builder:
 a tool to construct Hibernate HQL queries; HQL Builder is not a stand-alone program but rather a library to include in your project that uses hibernate to access the database; a separate client and (web)service is available but it runs well as a single program after being configured correctly and having access to the Hibernate entity classes and all necessary libraries of your project
