@@ -12,6 +12,4 @@ the libraries not available on the official Maven repository can be found here: 
 
 you can check out the code from the Subversion repository and take a look at the "somethingsomething-test" modules how to setup HQL Builder (to include these modules in the build process, you need to use the profile "inc-test-modules", -Pinc-test-modules)
 
-http://hql-builder.googlecode.com/svn/site/screen01.png
-
 ![](https://raw.githubusercontent.com/jurgendl/hql-builder/master/hql-builder/src/site/screen01.png)
